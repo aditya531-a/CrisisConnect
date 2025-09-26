@@ -1,0 +1,129 @@
+📝 Technical Prompt for Disaster Management Website
+
+Project Goal:
+Develop a responsive, user-friendly Disaster Management & Relief Website with real-time alerts, citizen reporting, interactive maps, health center locators, NGO collaboration, and multilingual support.
+
+🔹 Core Features
+
+Disaster Alerts Dashboard
+
+Show latest disaster alerts (mock data or API).
+
+Example alert: “Flood warning in Kolkata – High risk, issued at 10:30 AM”.
+
+Display alerts in cards with color-coded severity (Low = Green, Medium = Orange, High = Red).
+
+Auto-refresh every 5 minutes.
+
+Citizen Incident Reporting (Self-Reporting)
+
+Form with fields:
+
+Disaster Type (dropdown: Flood, Earthquake, Fire, etc.)
+
+Description (textarea)
+
+Location (Google Maps API or manual entry).
+
+Submitted reports:
+
+Stored in a backend database.
+
+Auto-populated as pins on the interactive map.
+
+Clickable pins show full report details.
+
+Interactive Disaster-Prone Regions Map
+
+Use Google Maps API / Leaflet.js.
+
+Features:
+
+Predefined disaster-prone zones (colored overlays).
+
+Citizen incident pins (auto-added).
+
+On click: show report details.
+
+Nearby Health Centers Locator
+
+Search for nearby hospitals/relief centers.
+
+Display:
+
+Name, Address, Contact Number, Distance.
+
+Powered by Google Places API / custom dataset.
+
+Emergency SOS Button
+
+Prominent SOS button on homepage.
+
+On click:
+
+Detects nearest hospital (mock dataset).
+
+Shows message: “Ambulance request sent to Apollo Hospital – ETA 5 mins”.
+
+Multilingual Support
+
+Language switcher (English, Hindi, Bengali, etc.).
+
+Use i18next / React Intl for implementation.
+
+Store translations in JSON files.
+
+NGO Collaboration Module
+a) NGO Directory / Partner List
+
+Card layout with:
+
+NGO Name & Logo
+
+Contact Info (email, phone)
+
+Type of Support (Food, Shelter, Medical, Rescue, Mental Health)
+
+Service Areas
+
+Search & Filter options.
+
+b) NGO Registration Form
+
+Fields:
+
+NGO Name
+
+Contact Person & Number
+
+Services Offered
+
+Operational Area
+
+New entries auto-update NGO Directory after approval.
+
+🔹 Tech Stack
+
+Frontend: React.js (Next.js optional), TailwindCSS / Bootstrap.
+
+Backend: Node.js + Express.js (or Django/Flask if Python preferred).
+
+Database: MongoDB / PostgreSQL.
+
+Maps & Location: Google Maps API / Leaflet.js.
+
+Auth (Optional): JWT-based authentication for NGOs.
+
+Multilingual: i18next / React Intl.
+
+🔹 Non-Functional Requirements
+
+Responsive Design: Mobile-first UI.
+
+Scalable Backend: Handle multiple simultaneous reports.
+
+Secure Data: Input validation, basic spam protection.
+
+Performance: Map & dashboard load under 3 seconds.
+
+⚡ Deliverable: A functional website with disaster alerts, reporting, mapping, health center locator, SOS button, multilingual support, and NGO collaboration features.
